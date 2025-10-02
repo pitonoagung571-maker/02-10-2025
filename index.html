@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUMIJA & PAD: Optimalisasi Pendapatan Daerah</title>
+    <!-- Memuat Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk font Inter -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-blue': '#1E40AF',
+                        'secondary-yellow': '#FBBF24',
+                        'dark-gray': '#1F2937',
+                        'light-bg': '#F9FAFB',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Mengatur scroll halus */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Styling untuk card interaktif */
+        .card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        /* Styling untuk input dan output di bagian simulasi */
+        #simulasi-output {
+            min-height: 10rem;
+        }
+    </style>
+</head>
+<body class="font-sans bg-light-bg text-dark-gray">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-primary-blue shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-2xl font-bold text-white tracking-wider">RUMIJA & PAD</a>
+                <div class="flex space-x-4">
+                    <a href="#tentang" class="text-white hover:text-secondary-yellow px-3 py-2 rounded-md text-sm font-medium transition duration-150">Tentang</a>
+                    <a href="#potensi" class="text-white hover:text-secondary-yellow px-3 py-2 rounded-md text-sm font-medium transition duration-150">Potensi</a>
+                    <a href="#simulasi" class="text-white hover:text-secondary-yellow px-3 py-2 rounded-md text-sm font-medium transition duration-150">Simulasi</a>
+                    <a href="TELAAH RUMIJA.pdf" target="_blank" class="text-white hover:text-secondary-yellow px-3 py-2 rounded-md text-sm font-medium transition duration-150">Dokumen Telaahan</a>
+                    <a href="#mindmap" class="text-white hover:text-secondary-yellow px-3 py-2 rounded-md text-sm font-medium transition duration-150">Mind Map</a>
+                    <a href="#video-tambang" class="text-white hover:text-secondary-yellow px-3 py-2 rounded-md text-sm font-medium transition duration-150">Video</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header class="bg-primary-blue py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-4">
+                Optimalisasi Ruang Milik Jalan (RUMIJA)
+            </h1>
+            <p class="text-xl text-secondary-yellow font-light mb-8 max-w-3xl mx-auto">
+                Telaahan Komprehensif Retribusi dan Regulasi untuk Peningkatan Pendapatan Asli Daerah (PAD)
+            </p>
+            <a href="#simulasi" class="inline-block bg-secondary-yellow text-primary-blue font-bold py-3 px-8 rounded-full shadow-lg hover:bg-yellow-400 transition duration-300 transform hover:scale-105">
+                Coba Simulasi PAD
+            </a>
+        </div>
+    </header>
+
+    <!-- Bagian 1: Tentang RUMIJA -->
+    <section id="tentang" class="py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-dark-gray text-center mb-12">Apa Itu RUMIJA?</h2>
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+                <div>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        <strong>Ruang Milik Jalan (RUMIJA)</strong> adalah aset strategis daerah yang meliputi ruang sepanjang jalan, di luar badan jalan, yang berpotensi menghasilkan Pendapatan Asli Daerah (PAD). Pemanfaatannya diatur melalui regulasi dan dikenakan <strong>Retribusi Daerah</strong> sesuai dengan <strong class="text-primary-blue">Undang-Undang Nomor 1 Tahun 2022 (UU HKPD)</strong>.
+                    </p>
+                    <p class="text-lg leading-relaxed border-l-4 border-primary-blue pl-4 py-2 bg-blue-50 rounded-lg">
+                        Optimalisasi RUMIJA sangat penting pasca-UU HKPD untuk memperkuat kemandirian fiskal daerah. Ini mencakup penertiban izin dan penetapan tarif yang adil dan transparan.
+                    </p>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-2xl">
+                    <img src="https://pupr.ngawikab.go.id/assets/uploads/2022/12/bagian-bagian-jalan-pupr-ngawi.jpg" alt="Diagram Bagian-Bagian Jalan dan RUMIJA" class="w-full h-auto object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1E40AF/FFFFFF?text=Ilustrasi+RUMIJA';">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian 2: Potensi dan Jenis Pemanfaatan -->
+    <section id="potensi" class="py-16 md:py-24 bg-primary-blue text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-secondary-yellow text-center mb-12">Tiga Sumber Potensi PAD dari RUMIJA</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1: Utilitas -->
+                <div class="bg-white text-dark-gray p-6 rounded-xl shadow-2xl card-hover transition duration-300">
+                    <svg class="w-12 h-12 text-primary-blue mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3m-6.406-7.062A5.5 5.5 0 0012 14.5a5.5 5.5 0 00-5.5-5.5h-1a2 2 0 00-2 2v2.25a2 2 0 002 2h1.5"></path></svg>
+                    <h3 class="text-xl font-semibold mb-3">1. Penempatan Utilitas</h3>
+                    <p class="text-base">Retribusi dari penempatan jaringan seperti <strong>kabel optik, pipa gas/air, tiang listrik/telepon</strong> di sepanjang RUMIJA. Membutuhkan regulasi yang ketat.</p>
+                </div>
+                <!-- Card 2: Reklame -->
+                <div class="bg-white text-dark-gray p-6 rounded-xl shadow-2xl card-hover transition duration-300">
+                    <svg class="w-12 h-12 text-primary-blue mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    <h3 class="text-xl font-semibold mb-3">2. Pemasangan Reklame</h3>
+                    <p class="text-base">Pemanfaatan ruang vertikal untuk <strong>papan iklan, baliho, dan media promosi</strong> komersial. Potensi besar di wilayah perkotaan strategis.</p>
+                </div>
+                <!-- Card 3: Akses Komersial -->
+                <div class="bg-white text-dark-gray p-6 rounded-xl shadow-2xl card-hover transition duration-300">
+                    <svg class="w-12 h-12 text-primary-blue mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    <h3 class="text-xl font-semibold mb-3">3. Akses Komersial & Jasa Usaha</h3>
+                    <p class="text-base">Izin membuka akses ke properti komersial, seperti <strong>SPBU, mal, atau kawasan rest area</strong>, serta layanan bisnis di dalamnya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian 3: Simulasi Sederhana PAD -->
+    <section id="simulasi" class="py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 bg-white p-8 rounded-xl shadow-2xl">
+            <h2 class="text-3xl font-bold text-primary-blue text-center mb-6">Simulasi Potensi Retribusi RUMIJA</h2>
+            <p class="text-center text-dark-gray mb-10">
+                Hitung perkiraan Retribusi Tahunan dari pemanfaatan RUMIJA di wilayah Anda.
+            </p>
+
+            <div class="space-y-6">
+                <!-- Input 1: Panjang Kabel Utilitas (meter) -->
+                <div class="flex flex-col">
+                    <label for="panjang-utilitas" class="text-lg font-medium mb-2">Panjang Total Kabel/Pipa Utilitas (km):</label>
+                    <input type="number" id="panjang-utilitas" value="50" min="0" oninput="hitungSimulasi()" class="p-3 border border-gray-300 rounded-lg focus:ring-secondary-yellow focus:border-secondary-yellow transition" placeholder="Masukkan panjang dalam km">
+                </div>
+
+                <!-- Input 2: Jumlah Titik Reklame (unit) -->
+                <div class="flex flex-col">
+                    <label for="jumlah-reklame" class="text-lg font-medium mb-2">Jumlah Titik Reklame Komersial (unit):</label>
+                    <input type="number" id="jumlah-reklame" value="25" min="0" oninput="hitungSimulasi()" class="p-3 border border-gray-300 rounded-lg focus:ring-secondary-yellow focus:border-secondary-yellow transition" placeholder="Masukkan jumlah unit reklame">
+                </div>
+
+                <!-- Input 3: Jumlah Akses Komersial (unit) -->
+                <div class="flex flex-col">
+                    <label for="jumlah-akses" class="text-lg font-medium mb-2">Jumlah Izin Akses Komersial (unit):</label>
+                    <input type="number" id="jumlah-akses" value="10" min="0" oninput="hitungSimulasi()" class="p-3 border border-gray-300 rounded-lg focus:ring-secondary-yellow focus:border-secondary-yellow transition" placeholder="Masukkan jumlah izin akses">
+                </div>
+
+                <!-- Tombol Hitung (opsional, karena sudah otomatis) -->
+                <button onclick="hitungSimulasi()" class="w-full bg-primary-blue text-white font-bold py-3 rounded-lg shadow-md hover:bg-blue-700 transition duration-300 transform hover:scale-[1.01]">
+                    Hitung Ulang Potensi
+                </button>
+            </div>
+
+            <!-- Output Simulasi -->
+            <div id="simulasi-output" class="mt-8 p-6 bg-light-bg border border-secondary-yellow rounded-lg shadow-inner">
+                <!-- Hasil perhitungan akan dimasukkan oleh JavaScript di sini -->
+            </div>
+
+            <!-- Visualisasi Canvas -->
+            <div class="mt-8">
+                <h3 class="text-xl font-semibold text-center mb-4 text-primary-blue">Visualisasi Komposisi PAD</h3>
+                <canvas id="grafikPAD" width="400" height="250" class="mx-auto"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian 4: Mind Map Video -->
+    <section id="mindmap" class="py-16 md:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-primary-blue text-center mb-10">Mind Map Visual</h2>
+            <div class="bg-white p-4 rounded-xl shadow-2xl overflow-hidden">
+                <video class="w-full h-auto rounded-lg" controls>
+                    <source src="2025-10-02 11-27-38.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian 5: Video Tambang Emas -->
+    <section id="video-tambang" class="py-16 md:py-24 bg-light-bg">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-primary-blue text-center mb-10">Video: Potensi Lain di Sekitar Jalan</h2>
+            <div class="bg-white p-4 rounded-xl shadow-2xl overflow-hidden">
+                <video class="w-full h-auto rounded-lg" controls>
+                    <source src="Tambang_Emas_Pinggir_Jalan.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-gray py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-300">
+            <p>&copy; 2025 Telaahan RUMIJA. Dokumentasi ini disusun untuk Optimalisasi PAD.</p>
+            <p class="text-sm mt-2">Didasarkan pada Telaahan Komprehensif Retribusi dan Regulasi Ruang Milik Jalan (RUMIJA).</p>
+        </div>
+    </footer>
+
+    <!-- Script JavaScript untuk Simulasi dan Canvas -->
+    <script>
+        function formatRupiah(number) {
+            return new Intl.NumberFormat('id-ID', {
+                style: 'currency',
+                currency: 'IDR',
+                minimumFractionDigits: 0
+            }).format(number);
+        }
+
+        function gambarGrafik(potensiUtilitas, potensiReklame, potensiAkses) {
+            const canvas = document.getElementById('grafikPAD');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            
+            const data = [potensiUtilitas, potensiReklame, potensiAkses];
+            const labels = ['Utilitas', 'Reklame', 'Akses'];
+            const colors = ['#3B82F6', '#FBBF24', '#10B981']; // Biru, Kuning, Hijau
+
+            const totalPotensi = data.reduce((sum, value) => sum + value, 0);
+            const canvasWidth = canvas.width;
+            const canvasHeight = canvas.height;
+            const padding = 40;
+            const chartWidth = canvasWidth - (2 * padding);
+            const chartHeight = canvasHeight - (2 * padding);
+            const barWidth = chartWidth / (data.length * 2);
+
+            ctx.clearRect(0, 0, canvasWidth, canvasHeight);
+            
+            ctx.beginPath();
+            ctx.moveTo(padding, padding);
+            ctx.lineTo(padding, chartHeight + padding);
+            ctx.lineTo(chartWidth + padding, chartHeight + padding);
+            ctx.strokeStyle = '#9CA3AF';
+            ctx.stroke();
+
+            if (totalPotensi === 0) {
+                 ctx.font = '16px Inter';
+                 ctx.fillStyle = '#6B7280';
+                 ctx.textAlign = 'center';
+                 ctx.fillText('Masukkan nilai untuk melihat grafik', canvasWidth / 2, canvasHeight / 2);
+                 return;
+            }
+
+            const maxValue = Math.max(...data);
+
+            data.forEach((value, i) => {
+                const barHeight = (value / maxValue) * chartHeight;
+                const x = padding + (i * chartWidth / data.length) + (barWidth / 2);
+                const y = chartHeight + padding - barHeight;
+
+                ctx.fillStyle = colors[i];
+                ctx.fillRect(x, y, barWidth, barHeight);
+
+                ctx.fillStyle = '#374151';
+                ctx.font = '12px Inter';
+                ctx.textAlign = 'center';
+                ctx.fillText(labels[i], x + barWidth / 2, chartHeight + padding + 15);
+                
+                ctx.font = 'bold 12px Inter';
+                ctx.fillText(formatRupiah(value), x + barWidth / 2, y - 5);
+            });
+        }
+
+        function hitungSimulasi() {
+            const panjangUtilitas = parseFloat(document.getElementById('panjang-utilitas').value) || 0;
+            const jumlahReklame = parseInt(document.getElementById('jumlah-reklame').value) || 0;
+            const jumlahAkses = parseInt(document.getElementById('jumlah-akses').value) || 0;
+
+            const tarifUtilitasPerKm = 5000000;
+            const tarifReklamePerUnit = 15000000;
+            const tarifAksesPerIzin = 7500000;
+
+            const potensiUtilitas = panjangUtilitas * tarifUtilitasPerKm;
+            const potensiReklame = jumlahReklame * tarifReklamePerUnit;
+            const potensiAkses = jumlahAkses * tarifAksesPerIzin;
+
+            const totalPotensi = potensiUtilitas + potensiReklame + potensiAkses;
+
+            const outputDetails = document.getElementById('simulasi-output');
+            if (!outputDetails) return;
+
+            outputDetails.innerHTML = `
+                <p class="text-xl font-semibold text-center mb-4 text-primary-blue">Hasil Perkiraan Retribusi Tahunan:</p>
+                <div class="text-center text-4xl font-extrabold text-dark-gray mb-4">${formatRupiah(totalPotensi)}</div>
+                <div class="space-y-1 text-left text-base max-w-sm mx-auto p-3 bg-blue-50 rounded-lg">
+                    <p>Utilitas (${panjangUtilitas.toFixed(0)} km): <span class="font-semibold">${formatRupiah(potensiUtilitas)}</span></p>
+                    <p>Reklame (${jumlahReklame} unit): <span class="font-semibold">${formatRupiah(potensiReklame)}</span></p>
+                    <p>Akses Komersial (${jumlahAkses} unit): <span class="font-semibold">${formatRupiah(potensiAkses)}</span></p>
+                </div>
+                <p class="text-sm text-center text-gray-500 mt-4">
+                    *Angka ini adalah perkiraan kasar. Tarif retribusi aktual ditentukan oleh Peraturan Daerah masing-masing.
+                </p>
+            `;
+
+            gambarGrafik(potensiUtilitas, potensiReklame, potensiAkses);
+        }
+
+        window.onload = hitungSimulasi;
+    </script>
+</body>
+</html>
+
